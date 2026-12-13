@@ -1,0 +1,108 @@
+
+/* ==============================
+   SITE HEADER
+============================== */
+
+.site-header {
+    width: 100%;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.our-names {
+    padding: 25px 15px;
+}
+
+.our-names a {
+    font-family: 'Allura', cursive;
+    font-size: 56px;
+    color: #1e352d;
+    text-decoration: none;
+}
+
+/* ==============================
+   NAVIGATION
+============================== */
+
+.main-navigation {
+    width: 100%;
+    padding: 10px 15px 25px;
+}
+
+.navigation-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navigation-links a {
+    display: inline-block;
+    color: #263b32;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 21px;
+    text-decoration: none;
+    padding-bottom: 8px;
+    border-bottom: 3px solid transparent;
+    transition: border-color 0.2s ease;
+}
+
+.navigation-links a:hover,
+.navigation-links a[aria-current="page"] {
+    border-bottom-color: #263b32;
+}
+
+/* Mobile menu button */
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #263b32;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* ==============================
+   MOBILE RESPONSIVENESS
+============================== */
+
+@media (max-width: 768px) {
+
+    .our-names {
+        padding: 20px 10px;
+    }
+
+    .our-names a {
+        font-size: 46px;
+    }
+
+    .main-navigation {
+        padding: 5px 15px 20px;
+    }
+
+    .menu-toggle {
+        display: block;
+        margin: 0 auto;
+    }
+
+    .navigation-links {
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+        padding-top: 20px;
+    }
+
+    .navigation-links.is-open {
+        display: flex;
+    }
+
+    .navigation-links a {
+        font-size: 19px;
+    }
+}
